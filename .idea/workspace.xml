@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e3352265-a3c5-4d2e-b262-89fa5311cb96" name="Changes" comment="merge" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="suggestion_strategy" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;JoksanBahena&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/EmilianoChofis/moprocor-back.git&quot;,
+    &quot;accountId&quot;: &quot;efd0db5f-71c1-419a-9f77-45b92012fb33&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2vBRFlxVIiUlxjxEPEtmJVYSGO8" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "E:/Develop/moprocor-back",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "configurable.group.language",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-6a121458b545-JavaScript-PY-251.25410.159" />
+        <option value="bundled-python-sdk-e0ed3721d81e-36ea0e71a18c-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.25410.159" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e3352265-a3c5-4d2e-b262-89fa5311cb96" name="Changes" comment="" />
+      <created>1743616379833</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1743616379833</updated>
+      <workItem from="1743616380994" duration="129000" />
+      <workItem from="1743616517444" duration="60000" />
+      <workItem from="1743616583957" duration="344000" />
+      <workItem from="1743644182912" duration="2998000" />
+      <workItem from="1743647986006" duration="1034000" />
+      <workItem from="1743697027241" duration="1613000" />
+      <workItem from="1745854563958" duration="50000" />
+      <workItem from="1745854938250" duration="4181000" />
+      <workItem from="1747327381759" duration="88000" />
+      <workItem from="1747327543474" duration="10797000" />
+      <workItem from="1747406101925" duration="14271000" />
+      <workItem from="1747435071747" duration="3985000" />
+      <workItem from="1747443228517" duration="220000" />
+      <workItem from="1747511022634" duration="4607000" />
+      <workItem from="1751647052624" duration="1198000" />
+      <workItem from="1751649915774" duration="3191000" />
+    </task>
+    <task id="LOCAL-00001" summary="agregar exception">
+      <option name="closed" value="true" />
+      <created>1745860805683</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1745860805683</updated>
+    </task>
+    <task id="LOCAL-00002" summary="update delivery info">
+      <option name="closed" value="true" />
+      <created>1747333721268</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1747333721268</updated>
+    </task>
+    <task id="LOCAL-00003" summary="changes status box y sheet">
+      <option name="closed" value="true" />
+      <created>1747348956170</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1747348956170</updated>
+    </task>
+    <task id="LOCAL-00004" summary="flujo de shipping">
+      <option name="closed" value="true" />
+      <created>1747428965460</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1747428965460</updated>
+    </task>
+    <task id="LOCAL-00005" summary="speed se agrego en sheet.py">
+      <option name="closed" value="true" />
+      <created>1747443244772</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1747443244772</updated>
+    </task>
+    <task id="LOCAL-00006" summary="merge">
+      <option name="closed" value="true" />
+      <created>1747443445963</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1747443445963</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="agregar exception" />
+    <MESSAGE value="update delivery info" />
+    <MESSAGE value="changes status box y sheet" />
+    <MESSAGE value="flujo de shipping" />
+    <MESSAGE value="speed se agrego en sheet.py" />
+    <MESSAGE value="merge" />
+    <option name="LAST_COMMIT_MESSAGE" value="merge" />
+  </component>
+</project>

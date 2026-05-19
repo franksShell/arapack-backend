@@ -1,0 +1,17 @@
+Index: models/program_planning.py
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>from datetime import datetime, date, time\r\nfrom typing import List, Optional\r\n\r\nfrom beanie import Document\r\nfrom pydantic import BaseModel\r\n\r\n\r\nclass ProcessedBox(BaseModel):\r\n    order_number: str\r\n    symbol: str\r\n    quantity: int\r\n    output: int\r\n    hierarchy: str\r\n    part: int\r\n    remaining: int\r\n    arapack_lot: str\r\n\r\n\r\nclass Sheet(BaseModel):\r\n    id: str\r\n    ect: int\r\n    roll_width: int\r\n    p1: int\r\n    p2: int\r\n    p3: int\r\n\r\n\r\nclass ProductionRun(BaseModel):\r\n    processed_boxes: List[ProcessedBox]\r\n    authorized_refile: bool\r\n    sheet: Sheet\r\n    scheduled_date: date\r\n    treatment: bool\r\n    start_time: time\r\n    end_time: time\r\n    refile: float\r\n    linear_meters: int\r\n    speed: int\r\n\r\n\r\nclass ProgramPlanning(Document):\r\n    production_runs: Optional[List[ProductionRun]] = []\r\n    created_at: datetime = datetime.now()\r\n    week_of_year: Optional[int] = 0\r\n\r\n    class Settings:\r\n        name = \"program_planning\"\r\n\r\n    class Config:\r\n        json_schema_extra = {\r\n            \"example\": {\r\n                \"production_runs\": [\r\n                    {\r\n                        \"processed_boxes\": [\r\n                            {\r\n                                \"order_number\": \"string\",\r\n                                \"symbol\": \"string\",\r\n                                \"quantity\": 0,\r\n                                \"output\": 0,\r\n                                \"hierarchy\": \"string\",\r\n                                \"part\": 0,\r\n                                \"remaining\": 0,\r\n                                \"arapack_lot\": \"string\",\r\n                            }\r\n                        ],\r\n                        \"authorized_refile\": True,\r\n                        \"sheet\": {\r\n                            \"id\": \"string\",\r\n                            \"ect\": 0,\r\n                            \"roll_width\": 0,\r\n                            \"p1\": 0,\r\n                            \"p2\": 0,\r\n                            \"p3\": 0,\r\n                        },\r\n                        \"scheduled_date\": \"2023-10-23\",\r\n                        \"treatment\": True,\r\n                        \"start_time\": \"2023-10-23T19:23:00\",\r\n                        \"end_time\": \"2023-10-23T19:23:00\",\r\n                        \"refile\": 0,\r\n                        \"linear_meters\": 0,\r\n                        \"speed\": 0,\r\n                    }\r\n                ],\r\n                \"created_at\": \"2023-10-23T19:23:00\",\r\n                \"week_of_year\": 20,\r\n            }\r\n        }\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/models/program_planning.py b/models/program_planning.py
+--- a/models/program_planning.py	(revision a71b28bfb908ab0d84ad9d17d5f8752040868c91)
++++ b/models/program_planning.py	(date 1751650077727)
+@@ -84,4 +84,4 @@
+                 "created_at": "2023-10-23T19:23:00",
+                 "week_of_year": 20,
+             }
+-        }
++        }
+\ No newline at end of file
